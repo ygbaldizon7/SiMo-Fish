@@ -1,0 +1,290 @@
+{
+  "status": "PASS_REPAIR_TRACEABILITY",
+  "geometry_status": "REVIEW_REQUIRED",
+  "shapely_version": "2.1.2",
+  "applied_initial_repairs_with_matching_hashes": 11,
+  "flagged_benchmark_polygons_now_valid": 14,
+  "test_repairs_verified": 2,
+  "instances_by_split": {
+    "train": 3017,
+    "test": 1612,
+    "validation": 1104,
+    "excluded_generic": 1612
+  },
+  "invalid_polygons_by_split": {
+    "train": 0,
+    "test": 1,
+    "validation": 0,
+    "excluded_generic": 21
+  },
+  "checks": [
+    {
+      "label": "20250217083241_20250217084344_000663_frame855_FPS45.txt",
+      "split": "train",
+      "instance_row": 4,
+      "clean_valid": true,
+      "initial_candidate_applied": true,
+      "initial_method": "2opt_vertex_reorder",
+      "clean_sha256": "742c5f5652d76089ff4c7c6b0be6a8d5e0b81b5efa765bfe7eaa0d3da6318d80"
+    },
+    {
+      "label": "20250217094914_20250217095537_000383_frame8325_FPS45.txt",
+      "split": "train",
+      "instance_row": 14,
+      "clean_valid": true,
+      "initial_candidate_applied": true,
+      "initial_method": "2opt_vertex_reorder",
+      "clean_sha256": "8450a3db456984740a55846495b66051452aa636cf9f8252e6fe1f7c37e36202"
+    },
+    {
+      "label": "20250217094914_20250217095537_000383_frame8460_FPS45.txt",
+      "split": "train",
+      "instance_row": 8,
+      "clean_valid": true,
+      "initial_candidate_applied": true,
+      "initial_method": "2opt_vertex_reorder",
+      "clean_sha256": "b61e6b99b3f28ce76eb4a55780065bc8922a0f0a6e61e9ede7b3818e52e22731"
+    },
+    {
+      "label": "20250217094914_20250217095537_000383_frame8775_FPS45.txt",
+      "split": "train",
+      "instance_row": 26,
+      "clean_valid": true,
+      "initial_candidate_applied": false,
+      "initial_method": "manual_required",
+      "clean_sha256": "7c7c857bf6eaf7a206946b0628ff95a600a667b0a7346e7ad870d3fcdaf1a8bf"
+    },
+    {
+      "label": "20250217094914_20250217095537_000383_frame8820_FPS45.txt",
+      "split": "train",
+      "instance_row": 19,
+      "clean_valid": true,
+      "initial_candidate_applied": true,
+      "initial_method": "2opt_vertex_reorder",
+      "clean_sha256": "0f4688cb3702de5b6210ab15dddf84605cc90d8120f0aba25753cb550ec14576"
+    },
+    {
+      "label": "20250217094914_20250217095537_000383_frame8910_FPS45.txt",
+      "split": "train",
+      "instance_row": 5,
+      "clean_valid": true,
+      "initial_candidate_applied": false,
+      "initial_method": "manual_required",
+      "clean_sha256": "c3c0c8b1d3b4f5f9c2912dc3efee32a4175e377693046169e81dac28789617eb"
+    },
+    {
+      "label": "20250219075804_20250219080901_000657_frame8595_FPS45.txt",
+      "split": "train",
+      "instance_row": 26,
+      "clean_valid": true,
+      "initial_candidate_applied": true,
+      "initial_method": "2opt_vertex_reorder",
+      "clean_sha256": "e486f37b0a643012867dcff1fea0a2b79ef0cd2fa38493f69f2c4fab21031b0e"
+    },
+    {
+      "label": "20250219075804_20250219080901_000657_frame8910_FPS45.txt",
+      "split": "train",
+      "instance_row": 6,
+      "clean_valid": true,
+      "initial_candidate_applied": true,
+      "initial_method": "2opt_vertex_reorder",
+      "clean_sha256": "7c994de8c8059e9e27ee088db6c53e6396e45573a42f099269f80ff5838afda2"
+    },
+    {
+      "label": "20250320110000_20250320111742_001062_frame8370_FPS45.txt",
+      "split": "val",
+      "instance_row": 15,
+      "clean_valid": true,
+      "initial_candidate_applied": false,
+      "initial_method": "manual_required",
+      "clean_sha256": "7c36d5247a0aa31459f17414947a73ef2ac29b80708032738cda3e6241d9f23c"
+    },
+    {
+      "label": "20250320110000_20250320111742_001062_frame8775_FPS45.txt",
+      "split": "val",
+      "instance_row": 16,
+      "clean_valid": true,
+      "initial_candidate_applied": true,
+      "initial_method": "shapely_make_valid_single_polygon",
+      "clean_sha256": "a4d82ef0fe6ccbf5027afce61acbe6d5ef67c6252516c47bfc30e89579f0665c"
+    },
+    {
+      "label": "20250320160000_20250320161741_001061_frame855_FPS45.txt",
+      "split": "val",
+      "instance_row": 3,
+      "clean_valid": true,
+      "initial_candidate_applied": true,
+      "initial_method": "shapely_make_valid_single_polygon",
+      "clean_sha256": "68ec9c839e4198d5d593a0c63322b16befce1f2204a7975765e59ed2b46af26f"
+    },
+    {
+      "label": "20250320160000_20250320161741_001061_frame8685_FPS45.txt",
+      "split": "val",
+      "instance_row": 6,
+      "clean_valid": true,
+      "initial_candidate_applied": true,
+      "initial_method": "2opt_vertex_reorder",
+      "clean_sha256": "77098181c97cdff74bfa0b5d432a60c20379e395058dbda8c71cdccd7872aa66"
+    },
+    {
+      "label": "20250322160000_20250322161742_001062_frame8595_FPS45.txt",
+      "split": "test",
+      "instance_row": 5,
+      "clean_valid": true,
+      "initial_candidate_applied": true,
+      "initial_method": "2opt_vertex_reorder",
+      "clean_sha256": "8a3aaed996707ed4653569e47e997519445fd2e3f9ef5c5478dd8da2af83ca8f",
+      "original_sha256": "be1af03dcc027bcf638d2c4b95d70979c36f0ca6e3b2f6053c6bbaad948be50c",
+      "repair_hashes_match": true,
+      "coordinates_and_instance_count_preserved": true
+    },
+    {
+      "label": "20250322160000_20250322161742_001062_frame8640_FPS45.txt",
+      "split": "test",
+      "instance_row": 16,
+      "clean_valid": true,
+      "initial_candidate_applied": true,
+      "initial_method": "2opt_vertex_reorder",
+      "clean_sha256": "fff910ffcd8d62760fdaf1b386844a65bc5313fba1be2289632cb24debd3ecd8",
+      "original_sha256": "2436a4e58fb05a0e53e0ba1f8c70841bd1165354e7047ae435e044f2a951b7cf",
+      "repair_hashes_match": true,
+      "coordinates_and_instance_count_preserved": true
+    }
+  ],
+  "geometry_findings": [
+    {
+      "label": "20250322160000_20250322161742_001062_frame8640_FPS45.txt",
+      "instance_row": 20,
+      "split": "test",
+      "validity": "Self-intersection[0.678497892162449 0.497884467442801]"
+    },
+    {
+      "label": "frame_120.txt",
+      "instance_row": 27,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.610026292685912 0.785417131593192]"
+    },
+    {
+      "label": "frame_2100.txt",
+      "instance_row": 7,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.380208 0.719444]"
+    },
+    {
+      "label": "frame_2240.txt",
+      "instance_row": 1,
+      "split": "excluded_generic",
+      "validity": "Ring Self-intersection[0.4625 0.477778]"
+    },
+    {
+      "label": "frame_2240.txt",
+      "instance_row": 5,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.403721899461484 0.684936577897448]"
+    },
+    {
+      "label": "frame_240.txt",
+      "instance_row": 17,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.659922168362517 0.728078714910819]"
+    },
+    {
+      "label": "frame_240.txt",
+      "instance_row": 23,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.393607983494606 0.673316214886491]"
+    },
+    {
+      "label": "frame_2560.txt",
+      "instance_row": 6,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.426423762790995 0.744928794767501]"
+    },
+    {
+      "label": "frame_280.txt",
+      "instance_row": 9,
+      "split": "excluded_generic",
+      "validity": "Ring Self-intersection[0.430729 0.301852]"
+    },
+    {
+      "label": "frame_280.txt",
+      "instance_row": 15,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.65 0.567593]"
+    },
+    {
+      "label": "frame_280.txt",
+      "instance_row": 17,
+      "split": "excluded_generic",
+      "validity": "Ring Self-intersection[0.669792 0.525926]"
+    },
+    {
+      "label": "frame_280.txt",
+      "instance_row": 27,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.474131681331423 0.331583930504255]"
+    },
+    {
+      "label": "frame_360.txt",
+      "instance_row": 5,
+      "split": "excluded_generic",
+      "validity": "Ring Self-intersection[0.508854 0.669444]"
+    },
+    {
+      "label": "frame_400.txt",
+      "instance_row": 8,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.636458 0.603704]"
+    },
+    {
+      "label": "frame_400.txt",
+      "instance_row": 23,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.461394329235584 0.760562418442848]"
+    },
+    {
+      "label": "frame_400.txt",
+      "instance_row": 25,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.491628556722666 0.797047525488774]"
+    },
+    {
+      "label": "frame_440.txt",
+      "instance_row": 1,
+      "split": "excluded_generic",
+      "validity": "Ring Self-intersection[0.61875 0.675]"
+    },
+    {
+      "label": "frame_520.txt",
+      "instance_row": 3,
+      "split": "excluded_generic",
+      "validity": "Ring Self-intersection[0.657813 0.583333]"
+    },
+    {
+      "label": "frame_520.txt",
+      "instance_row": 9,
+      "split": "excluded_generic",
+      "validity": "Ring Self-intersection[0.383333 0.57963]"
+    },
+    {
+      "label": "frame_560.txt",
+      "instance_row": 8,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.4625 0.524074]"
+    },
+    {
+      "label": "frame_640.txt",
+      "instance_row": 1,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.626563 0.416667]"
+    },
+    {
+      "label": "frame_640.txt",
+      "instance_row": 14,
+      "split": "excluded_generic",
+      "validity": "Self-intersection[0.39660868740134 0.250246996544221]"
+    }
+  ],
+  "scope": "Repair-log hashes plus a complete current geometry scan. Matching repaired polygons does not imply that all other polygons are valid. The three initial manual_required rows are not treated as automatically applied repairs. Visual approval is documented by the annotation-quality-control record; the script does not repeat human review. No annotation is changed.",
+  "repair_log_rows": 14
+}
