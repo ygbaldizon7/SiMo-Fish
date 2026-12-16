@@ -1,0 +1,76 @@
+{
+  "name": "Fast Silver-MOT \u2014 FINAL TEST frozen analysis",
+  "reference_inputs": [
+    "paired YOLO11s-seg detector cache",
+    "paired YOLO26s-seg detector cache",
+    "persistent cached frames only for appearance extraction"
+  ],
+  "optical_flow": false,
+  "sam2": false,
+  "tracker_ids_used_for_reference": false,
+  "population_prior": 30,
+  "pair_raster_scale": 0.5,
+  "base_min_conf": 0.1,
+  "base_max_centroid_norm": 0.85,
+  "base_area_ratio": [
+    0.3,
+    3.33
+  ],
+  "temporal_max_centroid_norm": 1.2,
+  "tiers": {
+    "strict": {
+      "min_model_conf": 0.35,
+      "min_cross_mask_iou": 0.6,
+      "max_cross_centroid_norm": 0.25,
+      "min_cross_area_ratio": 0.6,
+      "max_cross_area_ratio": 1.67,
+      "max_link_centroid_norm": 0.6,
+      "min_appearance_similarity": 0.75,
+      "min_aligned_mask_iou": 0.45,
+      "max_axial_distance": 0.3,
+      "min_temporal_area_ratio": 0.65,
+      "max_temporal_area_ratio": 1.54,
+      "max_cost_A": 0.45,
+      "max_cost_B": 0.45,
+      "min_votes": 4
+    },
+    "core": {
+      "min_model_conf": 0.25,
+      "min_cross_mask_iou": 0.5,
+      "max_cross_centroid_norm": 0.35,
+      "min_cross_area_ratio": 0.5,
+      "max_cross_area_ratio": 2.0,
+      "max_link_centroid_norm": 0.8,
+      "min_appearance_similarity": 0.6,
+      "min_aligned_mask_iou": 0.3,
+      "max_axial_distance": 0.45,
+      "min_temporal_area_ratio": 0.5,
+      "max_temporal_area_ratio": 2.0,
+      "max_cost_A": 0.6,
+      "max_cost_B": 0.6,
+      "min_votes": 3
+    },
+    "relaxed": {
+      "min_model_conf": 0.15,
+      "min_cross_mask_iou": 0.4,
+      "max_cross_centroid_norm": 0.5,
+      "min_cross_area_ratio": 0.4,
+      "max_cross_area_ratio": 2.5,
+      "max_link_centroid_norm": 1.0,
+      "min_appearance_similarity": 0.45,
+      "min_aligned_mask_iou": 0.18,
+      "max_axial_distance": 0.65,
+      "min_temporal_area_ratio": 0.4,
+      "max_temporal_area_ratio": 2.5,
+      "max_cost_A": 0.75,
+      "max_cost_B": 0.75,
+      "min_votes": 3
+    }
+  },
+  "min_track_seconds": 0.5,
+  "behavior_track_seconds": 2.0,
+  "test_used": true,
+  "split": "held-out TEST",
+  "no_retuning": true,
+  "protocol_sha256": "757d921ec8c46e4ccaf6dbe640187343546f43d5766ca572bcbeb404c074796f"
+}

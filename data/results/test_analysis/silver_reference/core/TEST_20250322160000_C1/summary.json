@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "757d921ec8c46e4ccaf6dbe640187343546f43d5766ca572bcbeb404c074796f",
+  "clip_id": "TEST_20250322160000_C1",
+  "session": "20250322160000",
+  "tier": "core",
+  "fps": 19.85,
+  "n_frames": 397,
+  "min_track_frames": 10,
+  "behavior_track_frames": 40,
+  "mean_base_cross_model_pairs": 32.8992443324937,
+  "mean_tier_consensus_observations": 11.246851385390428,
+  "silver_observations": 2217,
+  "silver_tracklets": 110,
+  "behavior_eligible_tracklets": 11,
+  "mean_tracklet_duration_s": 1.015342340279368,
+  "median_tracklet_duration_s": 0.7556675062972291,
+  "mean_silver_observations_per_frame": 5.584382871536524,
+  "frames_with_silver_reference": 397
+}

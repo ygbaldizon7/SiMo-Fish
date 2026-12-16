@@ -1,0 +1,45 @@
+{
+  "status": "FINAL HELD-OUT TEST ANALYSIS COMPLETE \u2014 NO RETUNING",
+  "primary_system": "YOLO26s-seg + FP-MAFT",
+  "silver_reference": "Fast Silver-MOT automatic high-confidence reference",
+  "primary_tier": "core",
+  "test_clips": [
+    "TEST_20250218120550_C1",
+    "TEST_20250322120000_C1",
+    "TEST_20250322160000_C1"
+  ],
+  "primary_tracking_core": {
+    "tier": "core",
+    "method": "FPMAFT_YOLO26",
+    "n_clips": 3,
+    "silver_observation_coverage_mean": 0.9679738263092217,
+    "silver_observation_coverage_sd": 0.04400932637617209,
+    "weighted_identity_purity_mean": 0.9369245054540357,
+    "weighted_identity_purity_sd": 0.0270564256472842,
+    "stable_tracklet_rate_mean": 0.6276102988071147,
+    "stable_tracklet_rate_sd": 0.10327333011745198,
+    "centroid_nrmse_mean": 0.055555615736308794,
+    "centroid_nrmse_sd": 0.023552989801442516,
+    "silver_association_consistency_mean": 0.9513965765599286,
+    "silver_association_consistency_sd": 0.013830825445058939,
+    "mean_visible_tracks_mean": 26.481273671047777,
+    "mean_visible_tracks_sd": 3.0347627901029646,
+    "fraction_exactly_30_visible_mean": 0.08219397439703487,
+    "fraction_exactly_30_visible_sd": 0.08532043188798667,
+    "max_jump_px_mean": 635.3977333939055,
+    "max_jump_px_sd": 373.73915521823346,
+    "silver_id_switches_sum": 376,
+    "frames_over_30_visible_sum": 0,
+    "jump_gt50_sum": 655,
+    "jump_gt100_sum": 145,
+    "jump_gt200_sum": 16
+  },
+  "primary_behavior_core": {
+    "method": "FPMAFT_YOLO26",
+    "n_descriptor_statistics": 11,
+    "median_sMAPE_percent": 19.24215351950115,
+    "mean_sMAPE_percent": 20.55726311031148,
+    "median_CCC": 0.8312251516818271,
+    "mean_CCC": 0.7124066490471854
+  }
+}
