@@ -1,0 +1,85 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "status": "PASS",
+  "checks": {
+    "test_image_manifest": {
+      "rows": 72,
+      "numeric_columns": 1,
+      "atol": 1e-07,
+      "rtol": 1e-08,
+      "status": "PASS"
+    },
+    "TEST_behavioral_fidelity_statistics": {
+      "rows": 132,
+      "numeric_columns": 12,
+      "atol": 1e-07,
+      "rtol": 1e-08,
+      "status": "PASS"
+    },
+    "TEST_core_method_behavioral_summary": {
+      "rows": 4,
+      "numeric_columns": 5,
+      "atol": 1e-07,
+      "rtol": 1e-08,
+      "status": "PASS"
+    },
+    "VALIDATION_behavioral_fidelity_statistics": {
+      "rows": 165,
+      "numeric_columns": 12,
+      "atol": 1e-07,
+      "rtol": 1e-08,
+      "status": "PASS"
+    },
+    "VALIDATION_core_method_behavioral_summary": {
+      "rows": 5,
+      "numeric_columns": 5,
+      "atol": 1e-07,
+      "rtol": 1e-08,
+      "status": "PASS"
+    },
+    "controlled_error_behavior_summary": {
+      "rows": 84,
+      "numeric_columns": 7,
+      "atol": 1e-07,
+      "rtol": 1e-08,
+      "status": "PASS"
+    },
+    "TEST_tracking_per_tracklet": {
+      "rows": 5728,
+      "numeric_columns": 8,
+      "atol": 1e-07,
+      "rtol": 1e-08,
+      "status": "PASS"
+    },
+    "TEST_tracking_per_clip": {
+      "rows": 36,
+      "numeric_columns": 9,
+      "atol": 1e-07,
+      "rtol": 1e-08,
+      "status": "PASS"
+    },
+    "TEST_tracking_aggregate": {
+      "rows": 12,
+      "numeric_columns": 22,
+      "atol": 1e-07,
+      "rtol": 1e-08,
+      "status": "PASS"
+    }
+  },
+  "scope": "Recalculation from frozen paired descriptors, frame matches and retained logs; no detector inference or training.",
+  "dataset_counts": {
+    "train": {
+      "images": 124,
+      "instances": 3017
+    },
+    "validation": {
+      "images": 48,
+      "instances": 1104
+    },
+    "test": {
+      "images": 72,
+      "instances": 1612
+    }
+  }
+}
