@@ -1,0 +1,30 @@
+{
+  "models": [
+    "YOLO11s-seg",
+    "YOLO26s-seg"
+  ],
+  "imgsz": 640,
+  "optimizer": "AdamW",
+  "lr0": 0.001,
+  "epochs": 200,
+  "patience": 30,
+  "seed": 42,
+  "deterministic": true,
+  "fliplr": 0.5,
+  "flipud": 0.5,
+  "degrees": 20,
+  "scale": 0.1,
+  "hsv_h": 0.015,
+  "hsv_s": 0.3,
+  "hsv_v": 0.25,
+  "mosaic": 0,
+  "mixup": 0,
+  "copy_paste": 0,
+  "pretrained": true,
+  "batch": -1,
+  "ultralytics": "8.4.150",
+  "resolved_batch_sizes": {
+    "YOLO11s-seg": 12,
+    "YOLO26s-seg": 8
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "included_checkpoints": {
+    "YOLO11s-seg-paired": "models/yolo11s-seg-paired.pt",
+    "YOLO11s-seg-comparator": "models/yolo11s-seg-comparator.pt",
+    "YOLO26s-seg-paired": "models/yolo26s-seg-paired.pt"
+  },
+  "source_video_filenames": {
+    "20250320110000": "20250320110000_20250320111742_001062.mp4",
+    "20250320160000": "20250320160000_20250320161741_001061.mp4",
+    "20250218120550": "20250218120550_20250218121603_000612.mp4",
+    "20250322120000": "20250322120000_20250322121741_001061.mp4",
+    "20250322160000": "20250322160000_20250322161742_001062.mp4"
+  },
+  "fpmaft_external_dependency": "SAM 2.1 Hiera base-plus checkpoint and the matching SAM2 configuration/source installation",
+  "runtime_reported_for_detector_training_and_final_test": {
+    "python": "3.13.15",
+    "pytorch": "2.11.0+cu128",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA Tesla T4",
+    "ultralytics": "8.4.150"
+  }
+}
