@@ -1,0 +1,21 @@
+{
+  "status": "PASS_REPAIR_TRACEABILITY",
+  "geometry_status": "REVIEW_REQUIRED",
+  "shapely_version": "2.1.2",
+  "applied_initial_repairs_with_matching_hashes": 11,
+  "flagged_benchmark_polygons_now_valid": 14,
+  "test_repairs_verified": 2,
+  "instances_by_split": {
+    "train": 3017,
+    "test": 1612,
+    "validation": 1104,
+    "excluded_generic": 1612
+  },
+  "invalid_polygons_by_split": {
+    "train": 0,
+    "test": 1,
+    "validation": 0,
+    "excluded_generic": 21
+  },
+  "repair_log_rows": 14
+}
