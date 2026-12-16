@@ -1,0 +1,30 @@
+{
+  "status": "FINAL HELD-OUT TEST \u2014 NO FURTHER TUNING",
+  "test_sessions": [
+    "20250218120550",
+    "20250322120000",
+    "20250322160000"
+  ],
+  "video_clip_seconds": 20.0,
+  "video_selection_rule": "centered: start=(duration-clip_duration)/2",
+  "video_clips_per_session": 1,
+  "primary_system": "YOLO26s-seg-paired-seed42 + FP-MAFT",
+  "strong_comparator": "YOLO11s-seg-dev-seed42 + MAFT",
+  "fast_baselines": [
+    "LegacyIDManager30 + YOLO11s-seg-paired-seed42",
+    "LegacyIDManager30 + YOLO26s-seg-paired-seed42"
+  ],
+  "optional_fpmaft_yolo11_test": false,
+  "n_fish": 30,
+  "fpmaft_burn_in_seconds": 2.0,
+  "fpmaft_burn_in_max_gap_seconds": 0.25,
+  "weights_sha256": {
+    "YOLO11s-seg-paired": "3e9919c86847d8781467f242ee04cf366fef7c0278d4a2d3d2c6de293b18f219",
+    "YOLO26s-seg-paired": "ef7535737375a5a79df28223e0f2edc3f7094b674adc22a5b75800e62d21605b",
+    "YOLO11s-seg-dev": "25a3d53cdef4c5484b3a4db9b6e6146b0a447b1391a4e24ccb6f6394deb9a024"
+  },
+  "segmentation_test_images_expected": 72,
+  "segmentation_test_instances_expected": 1612,
+  "rule_after_test": "No tuning, no threshold changes, no architecture changes.",
+  "protocol_sha256": "c900142900dbc584fd587881d1f8444f274593da004f8eba44deff336b46507b"
+}

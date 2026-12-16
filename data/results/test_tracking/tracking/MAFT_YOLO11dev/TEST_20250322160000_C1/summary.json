@@ -1,0 +1,15 @@
+{
+  "protocol_sha256": "c900142900dbc584fd587881d1f8444f274593da004f8eba44deff336b46507b",
+  "method": "MAFT_YOLO11dev",
+  "clip_id": "TEST_20250322160000_C1",
+  "session": "20250322160000",
+  "frames": 397,
+  "unique_ids": 44,
+  "mean_visible_ids": 24.879093198992443,
+  "mean_detections": 38.47858942065491,
+  "memory_frame_fraction": 0.32997481108312343,
+  "bridge_frame_fraction": 0.0982367758186398,
+  "reactivations": 103,
+  "tracker_runtime_s": 445.2469503879547,
+  "tracker_only_fps": 0.8916400205640579
+}
