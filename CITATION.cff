@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Cite the associated manuscript and the SiMo-Fish dataset separately."
+type: software
+title: "SiMoFish reproducibility materials for behavioral measurement fidelity"
+version: 1.0.0
+date-released: '2026-09-18'
+authors:
+  - family-names: "González-Baldizón"
+    given-names: "Yair"
+  - family-names: "Roque"
+    given-names: "Ana"
+  - family-names: "Ibarra-Zatarain"
+    given-names: "Zohar"
+  - family-names: "Duncan"
+    given-names: "Neil J."
+  - family-names: "Pérez-Pérez"
+    given-names: "Esvan-Jesús"
+keywords:
+  - aquaculture
+  - fish tracking
+  - behavioral fidelity
+  - instance segmentation
+  - reproducibility

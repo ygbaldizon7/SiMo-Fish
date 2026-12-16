@@ -1,0 +1,8 @@
+# CPU numerical replay environment
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+Pillow==12.3.0
+PyYAML==6.0.3
+Shapely==2.1.2

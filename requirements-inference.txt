@@ -1,0 +1,11 @@
+# GPU inference inventory. Install a CUDA-compatible PyTorch build separately.
+numpy
+pandas
+scipy
+matplotlib
+Pillow
+opencv-python
+ultralytics==8.4.150
+torch
+huggingface-hub
+# SAM2 source/configuration and FFmpeg are additional requirements; see docs/INFERENCE.md.
